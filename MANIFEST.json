@@ -1,0 +1,271 @@
+[
+  {
+    "family": "Playfair Display",
+    "folder": "LICENSE_FREE/01_Playfair_Display",
+    "source": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay",
+    "files": [
+      {
+        "filename": "PlayfairDisplay[wght].ttf",
+        "git_blob_sha": "7a09eb71f10622fd083134ac9ed46f59b21bee18"
+      },
+      {
+        "filename": "PlayfairDisplay-Italic[wght].ttf",
+        "git_blob_sha": "94fae1f2853dd325b1a3602370780d154ffc8c89"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "13153890847ba9bde8a852596d1515261156e474"
+      }
+    ]
+  },
+  {
+    "family": "Bodoni Moda",
+    "folder": "LICENSE_FREE/02_Bodoni_Moda",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bodonimoda",
+    "files": [
+      {
+        "filename": "BodoniModa[opsz,wght].ttf",
+        "git_blob_sha": "c5d582f8003ae692761dd8e9ce69de23cb9fea53"
+      },
+      {
+        "filename": "BodoniModa-Italic[opsz,wght].ttf",
+        "git_blob_sha": "174375b9265ac430071f6f1f20de8dbe088c61c1"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "973cec73f0874f3b7821a44ff43e4a4c88e44844"
+      }
+    ]
+  },
+  {
+    "family": "Gloock",
+    "folder": "LICENSE_FREE/03_Gloock",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gloock",
+    "files": [
+      {
+        "filename": "Gloock-Regular.ttf",
+        "git_blob_sha": "38b454cafbc8ad6af68a78133d7b505885850b78"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "3a6f194de3bd32e31fb8b44b5b440a08ca6acf89"
+      }
+    ]
+  },
+  {
+    "family": "Noto Serif Display",
+    "folder": "LICENSE_FREE/04_Noto_Serif_Display",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifdisplay",
+    "files": [
+      {
+        "filename": "NotoSerifDisplay[wdth,wght].ttf",
+        "git_blob_sha": "aaf1b30b37be2a157879524a5b352a24a21ca0df"
+      },
+      {
+        "filename": "NotoSerifDisplay-Italic[wdth,wght].ttf",
+        "git_blob_sha": "39f77c9274d2fbfc9ce9b3ea9aec537502c7e184"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "94d1bf7b52481343e2983fb7751e8b7abe1ea07b"
+      }
+    ]
+  },
+  {
+    "family": "DM Serif Display",
+    "folder": "LICENSE_FREE/05_DM_Serif_Display",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dmserifdisplay",
+    "files": [
+      {
+        "filename": "DMSerifDisplay-Regular.ttf",
+        "git_blob_sha": "bc5ed0cea657f264ea9c2a11a54da62ed619c5da"
+      },
+      {
+        "filename": "DMSerifDisplay-Italic.ttf",
+        "git_blob_sha": "5369414a2df59bf462a88aa0f04a81ff18f1eb80"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "be384f0ec9b54c6fed236106d3f6dfa029780b1b"
+      }
+    ]
+  },
+  {
+    "family": "Cormorant Garamond",
+    "folder": "LICENSE_FREE/06_Cormorant_Garamond",
+    "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+    "files": [
+      {
+        "filename": "CormorantGaramond[wght].ttf",
+        "git_blob_sha": "d992a83ce525c330fad3a19087746bcb2dc038ee"
+      },
+      {
+        "filename": "CormorantGaramond-Italic[wght].ttf",
+        "git_blob_sha": "0d914e7663b7a1429d06ec60a5c5bb026031a2ef"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "507d70f4565352dbfcf2dfc9b42eb092b57c0be8"
+      }
+    ]
+  },
+  {
+    "family": "Newsreader",
+    "folder": "LICENSE_FREE/07_Newsreader",
+    "source": "https://github.com/google/fonts/tree/main/ofl/newsreader",
+    "files": [
+      {
+        "filename": "Newsreader[opsz,wght].ttf",
+        "git_blob_sha": "ad4a9a8c44ec328c80b61c773f1ba02f6b5ed292"
+      },
+      {
+        "filename": "Newsreader-Italic[opsz,wght].ttf",
+        "git_blob_sha": "d25879656a601d44c49836f9e773d100190c62e1"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "d2d4f407109e9c74b8ab502fc79b912408ab8e41"
+      }
+    ]
+  },
+  {
+    "family": "Prata",
+    "folder": "LICENSE_FREE/08_Prata",
+    "source": "https://github.com/google/fonts/tree/main/ofl/prata",
+    "files": [
+      {
+        "filename": "Prata-Regular.ttf",
+        "git_blob_sha": "6c0e862cdb2c2409546fb2c42a709319db43f538"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "08d5c60ccb7ace797ec571aaf3da45da9e9259f3"
+      }
+    ]
+  },
+  {
+    "family": "Libre Caslon Display",
+    "folder": "LICENSE_FREE/09_Libre_Caslon_Display",
+    "source": "https://github.com/google/fonts/tree/main/ofl/librecaslondisplay",
+    "files": [
+      {
+        "filename": "LibreCaslonDisplay-Regular.ttf",
+        "git_blob_sha": "85304456a69e0d6bb48255cf8ce73f86dc471f3d"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "80e580640e38632d712deebc31a592dee686ec92"
+      }
+    ]
+  },
+  {
+    "family": "EB Garamond",
+    "folder": "LICENSE_FREE/10_EB_Garamond",
+    "source": "https://github.com/google/fonts/tree/main/ofl/ebgaramond",
+    "files": [
+      {
+        "filename": "EBGaramond[wght].ttf",
+        "git_blob_sha": "52d34b86ec20977f222ce37e8158e6b3002c0a31"
+      },
+      {
+        "filename": "EBGaramond-Italic[wght].ttf",
+        "git_blob_sha": "f9ad996001c8ee72fd43b4b8e67c8924b7f615b1"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "c1ec5e1818415eab6f8fca95a230af477d64eb61"
+      }
+    ]
+  },
+  {
+    "family": "Instrument Serif",
+    "folder": "LICENSE_FREE/11_Instrument_Serif",
+    "source": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+    "files": [
+      {
+        "filename": "InstrumentSerif-Regular.ttf",
+        "git_blob_sha": "36fac00ef9b7d523236df6536cb09c712bb2c7e4"
+      },
+      {
+        "filename": "InstrumentSerif-Italic.ttf",
+        "git_blob_sha": "192c3eda9864241ad280e9bcc84e258c80a4a588"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "669ce7917bec662fcf7244d37f49c4277f6fbd73"
+      }
+    ]
+  },
+  {
+    "family": "Fraunces",
+    "folder": "LICENSE_FREE/12_Fraunces",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+    "files": [
+      {
+        "filename": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+        "git_blob_sha": "8210f9488d3c732359a9292dd09aca3f2bae830e"
+      },
+      {
+        "filename": "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+        "git_blob_sha": "2ddf59a11b89a3d6b2816ea6ae7965026c08143a"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "22fa7ce5733434d0c634f6e55116f410858e938c"
+      }
+    ]
+  },
+  {
+    "family": "Libre Bodoni",
+    "folder": "LICENSE_FREE/13_Libre_Bodoni",
+    "source": "https://github.com/google/fonts/tree/main/ofl/librebodoni",
+    "files": [
+      {
+        "filename": "LibreBodoni[wght].ttf",
+        "git_blob_sha": "3ce9fb31d40ed928ed8f841f253ffb99332eea17"
+      },
+      {
+        "filename": "LibreBodoni-Italic[wght].ttf",
+        "git_blob_sha": "a45c34592160435c6715f2480d1a0e78ab667f38"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "f5c5ae5d0581594495d425b5c3dae43b48e1ca17"
+      }
+    ]
+  },
+  {
+    "family": "GFS Didot",
+    "folder": "LICENSE_FREE/14_GFS_Didot",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gfsdidot",
+    "files": [
+      {
+        "filename": "GFSDidot-Regular.ttf",
+        "git_blob_sha": "4e771c995cc09c2a994c77b93568a2d1f4c1ded7"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "46a35000edf11c31d1a2b5d2c0ae85ddaf5ba7ee"
+      }
+    ]
+  },
+  {
+    "family": "Libre Baskerville",
+    "folder": "LICENSE_FREE/15_Libre_Baskerville",
+    "source": "https://github.com/google/fonts/tree/main/ofl/librebaskerville",
+    "files": [
+      {
+        "filename": "LibreBaskerville[wght].ttf",
+        "git_blob_sha": "eae4eba83203138da3a3a7603b598b7ebc5a5238"
+      },
+      {
+        "filename": "LibreBaskerville-Italic[wght].ttf",
+        "git_blob_sha": "22a7e0fa0ed2724dd8b592f3f8c0de85f3d3fda1"
+      },
+      {
+        "filename": "OFL.txt",
+        "git_blob_sha": "92b1e6ca1cfa6f9dfe4ec67468596606fc334c4f"
+      }
+    ]
+  }
+]
